@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>¿Qué personaje eres?</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Kanit:wght@800&family=Lilita+One&family=Nunito:wght@400;700;800&family=Russo+One&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+  <link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+  <div id="fondo-anime"></div>
+
+  <section id="formulario" class="pantalla">
+    <h1 id="titulo">¿Qué personaje eres?</h1>
+
+    <div class="fila">
+      <label for="input-nombre">Tu nombre</label>
+      <input id="input-nombre" type="text" maxlength="20" autocomplete="off" placeholder="Escribe tu nombre">
+    </div>
+
+    <div class="fila">
+      <p class="etiqueta">Eres</p>
+      <div id="genero">
+        <button type="button" class="opcion-genero" data-genero="mujer" aria-pressed="false">Mujer</button>
+        <button type="button" class="opcion-genero" data-genero="hombre" aria-pressed="false">Hombre</button>
+      </div>
+    </div>
+
+    <p class="etiqueta">Elige un anime</p>
+    <div id="carrusel">
+      <button type="button" id="flecha-izq" class="flecha" aria-label="Anime anterior"><i class="fa-solid fa-circle-chevron-left"></i></button>
+      <div id="lista-animes"></div>
+      <button type="button" id="flecha-der" class="flecha" aria-label="Anime siguiente"><i class="fa-solid fa-circle-chevron-right"></i></button>
+    </div>
+
+    <button id="btn-siguiente" disabled>Siguiente</button>
+  </section>
+
+  <script src="animes.js"></script>
+  <script src="inicio.js"></script>
+</body>
+</html>
