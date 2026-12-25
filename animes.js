@@ -36,6 +36,7 @@ const ANIMES = [
     imagen: "img/solo leveling.webp",
     colores: ["#6a3df0", "#0f1b4d"],
     brillo: "#8a6bff",
-    disponible: false
+    fondo: "solo leveling/img/fondosolo.webp",
+    disponible: true
   }
 ];
